@@ -1,0 +1,20 @@
+# Run these commands after creating your GitHub repository:
+
+git remote add origin https://github.com/YOUR_USERNAME/valentines.git
+git branch -M main
+git push -u origin main
+
+# Note: The MP3 file is too large for GitHub. You have two options:
+# Option 1: Use a smaller MP3 file (under 25MB)
+# Option 2: Host the MP3 elsewhere and update the src URL in index.html
+
+# After pushing, enable GitHub Pages:
+# 1. Go to your repository on GitHub
+# 2. Click Settings tab
+# 3. Scroll down to "Pages" section
+# 4. Source: Deploy from branch
+# 5. Branch: main
+# 6. Folder: / (root)
+# 7. Click Save
+
+# Your site will be available at: https://YOUR_USERNAME.github.io/valentines/
